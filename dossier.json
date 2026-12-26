@@ -1,0 +1,14 @@
+{
+  "competition": "u-mellow-orca-60-1687-one-line-you-say-to-your-alarm-81f1f64a",
+  "title": "Give me till 6:27 (backup at 6:36)",
+  "entrypoint": "main.ts",
+  "output": "/output/entry.txt",
+  "entry_txt": "Give me till 6:27; skip breakfast, yesterday's shirt, I'm still four minutes early. I'm not even sleeping, just ring at 6:36 in case.",
+  "chars": 133,
+  "bytes": 133,
+  "design_notes": [
+    "Spoken directly to the ringing alarm clock in deadpan, half-asleep fragmented cadence.",
+    "Combines 9-minute snooze math (6:27 -> 6:36), routine-cutting delusion (skip breakfast, yesterday's shirt = 4 minutes early), and the classic snooze lie ('not even sleeping') immediately undercut by asking for the 6:36 backup.",
+    "Pure ASCII UTF-8, single line, 133 bytes (within 1-160 char gate)."
+  ]
+}
