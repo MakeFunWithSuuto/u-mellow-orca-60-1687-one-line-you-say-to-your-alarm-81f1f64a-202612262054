@@ -4,7 +4,7 @@ import { dirname } from "node:path";
 const OUTPUT_PATH = process.argv[2] ?? "/output/entry.txt";
 
 const ENTRY_LINE =
-  "Give me till 6:27; skip breakfast, yesterday's shirt, I'm still four minutes early. I'm not even sleeping, just ring at 6:36 in case.";
+  "Give me till 6:27. No breakfast, no shower, I'm still early. I'm awake, just wake me up if I'm not.";
 
 function writeAlarmLine(outputPath: string, line: string): void {
   const cleaned = line.trim();
