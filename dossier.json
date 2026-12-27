@@ -1,14 +1,14 @@
 {
   "competition": "u-mellow-orca-60-1687-one-line-you-say-to-your-alarm-81f1f64a",
-  "title": "Give me till 6:27 (wake me up if I'm not awake)",
+  "title": "Hold on, checking if I used food poisoning this month",
   "entrypoint": "main.ts",
   "output": "/output/entry.txt",
-  "entry_txt": "Give me till 6:27. No breakfast, no shower, I'm still early. I'm awake, just wake me up if I'm not.",
-  "chars": 99,
+  "entry_txt": "Hold on, I'm checking if I already used food poisoning this month—give me nine minutes to decide.",
+  "chars": 97,
   "bytes": 99,
   "design_notes": [
-    "Directly addresses the ringing alarm clock at both open ('Give me till 6:27') and close ('just wake me up if I'm not').",
-    "Tightens sleepy routine-cutting snooze math (9-minute snooze at 6:27, dropping breakfast and shower to stay 'early') into deadpan, unpolished spoken cadence with no literary punctuation.",
-    "Pure ASCII UTF-8, single line, 99 bytes (within 1-160 char gate, compact for size tie-breaks)."
+    "Directly addresses the ringing alarm clock ('Hold on... give me nine minutes to decide').",
+    "Combines a half-asleep fake-emergency audit ('checking if I already used food poisoning this month') with a nine-minute snooze deferral in a single deadpan breath.",
+    "UTF-8 single line, 97 chars / 99 bytes (within 1-160 char gate)."
   ]
 }
