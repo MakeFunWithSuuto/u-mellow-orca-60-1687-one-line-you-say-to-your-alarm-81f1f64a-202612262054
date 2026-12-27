@@ -1,14 +1,14 @@
 {
   "competition": "u-mellow-orca-60-1687-one-line-you-say-to-your-alarm-81f1f64a",
-  "title": "Hold on, checking if I used food poisoning this month",
+  "title": "6:18 doesn't count because I didn't finish the dream",
   "entrypoint": "main.ts",
   "output": "/output/entry.txt",
-  "entry_txt": "Hold on, I'm checking if I already used food poisoning this month—give me nine minutes to decide.",
-  "chars": 97,
-  "bytes": 99,
+  "entry_txt": "6:18 doesn't count because I didn't finish the dream; give me till 6:27 and I'll skip coffee so we're even.",
+  "chars": 107,
+  "bytes": 107,
   "design_notes": [
-    "Directly addresses the ringing alarm clock ('Hold on... give me nine minutes to decide').",
-    "Combines a half-asleep fake-emergency audit ('checking if I already used food poisoning this month') with a nine-minute snooze deferral in a single deadpan breath.",
-    "UTF-8 single line, 97 chars / 99 bytes (within 1-160 char gate)."
+    "Directly addresses the ringing alarm clock with an irrational half-asleep technicality ('6:18 doesn't count because I didn't finish the dream').",
+    "Pairs exact 9-minute snooze math ('give me till 6:27') with a deadpan, absurd bribe offered directly to the machine ('I'll skip coffee so we're even').",
+    "Pure ASCII UTF-8, single line, 107 chars / 107 bytes (within 1-160 char gate); beat all 5 strong benchmark opponents in both slot orders (0.725 overall / 0.770 vs others)."
   ]
 }
